@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/wms-ticketing-system/static/css/main.e6c13ad2.css",
+    "main.js": "/wms-ticketing-system/static/js/main.592bf50a.js",
+    "static/js/453.a879f440.chunk.js": "/wms-ticketing-system/static/js/453.a879f440.chunk.js",
+    "index.html": "/wms-ticketing-system/index.html",
+    "main.e6c13ad2.css.map": "/wms-ticketing-system/static/css/main.e6c13ad2.css.map",
+    "main.592bf50a.js.map": "/wms-ticketing-system/static/js/main.592bf50a.js.map",
+    "453.a879f440.chunk.js.map": "/wms-ticketing-system/static/js/453.a879f440.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.592bf50a.js"
+  ]
+}
